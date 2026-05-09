@@ -1,0 +1,7 @@
+[
+    { "id": 1, "name": "Dr. Sarah Khan",      "specialization": "Cardiology",   "availability": "Mon-Wed 9AM-1PM" },
+    { "id": 2, "name": "Dr. Tanvir Ahmed",    "specialization": "Pediatrics",   "availability": "Tue-Thu 10AM-2PM" },
+    { "id": 3, "name": "Dr. Nusrat Hossain",  "specialization": "Dermatology",  "availability": "Sat-Sun 3PM-7PM" },
+    { "id": 4, "name": "Dr. Imran Rahman",    "specialization": "Orthopedics",  "availability": "Mon-Fri 4PM-8PM" },
+    { "id": 5, "name": "Dr. Lamia Chowdhury", "specialization": "Neurology",    "availability": "Wed-Sat 11AM-3PM" }
+]
